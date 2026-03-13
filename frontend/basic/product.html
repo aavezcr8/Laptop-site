@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">Prime<span>Computers</span></div>
+</nav>
+
+<div class="product-detail">
+
+    <!-- LEFT IMAGE -->
+    <div class="detail-image">
+        <img id="productImage">
+    </div>
+
+    <!-- RIGHT INFO -->
+    <div class="detail-info">
+        <h1 id="productName"></h1>
+
+        <div class="rating">★★★★☆ <span>4.5</span></div>
+
+        <p id="productDesc"></p>
+
+        <h2>
+            ₹<span id="offerPrice"></span>
+            <del id="realPrice"></del>
+        </h2>
+
+        <div class="actions">
+            <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+         <button class="card-buy-btn"onclick="addToCart()"> Buy now</button>
+
+</button>
+
+        </div>
+    </div>
+</div>
+<section class="specifications">
+  <h2>Specifications</h2>
+  <div id="specContainer"></div>
+</section>
+<!-- ================= FEATURED PRODUCTS ================= -->
+<h2 class="featured-title">
+    Featured <span>Products</span>
+</h2>
+
+<div id="featuredList" class="featured-grid"></div>
+
+<script src="product.js"></script>
+</body>
+</html>

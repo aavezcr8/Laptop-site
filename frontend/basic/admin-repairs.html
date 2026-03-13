@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+
+<div class="topbar">
+    <h2>Prime<span>Computers</span></h2>
+</div>
+
+<div class="container">
+
+ <div class="sidebar">
+    <a href="admin.html" class="nav-item ">
+        ➕ Add Product
+    </a>
+
+    <a href="product-list.html" class="nav-item">
+        📦 Product List
+    </a>
+
+    <a href="orders.html" class="nav-item">
+        🧾 Orders
+    </a>
+     <a href="admin-repairs.html" class="nav-item active">
+        🔨 Repair Requests
+    </a>
+    
+</div>
+<div class="main-content">
+
+<h2>Repair Requests</h2>
+
+<div class="table-container">
+
+<table class="orders-table">
+
+<thead>
+<tr>
+<th>User</th>
+<th>Laptop</th>
+<th>Issue</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="adminRepair"></tbody>
+</table>
+</div>
+</div>
+<script src="admin-repairs.js"></script>
+</div>
+</body>
+</html>

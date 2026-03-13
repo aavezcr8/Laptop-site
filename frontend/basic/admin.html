@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+
+<div class="topbar">
+    <h2>Prime<span>Computers</span></h2>
+</div>
+
+<div class="container">
+
+ <div class="sidebar">
+    <a href="admin.html" class="nav-item active">
+        ➕ Add Product
+    </a>
+
+    <a href="product-list.html" class="nav-item">
+        📦 Product List
+    </a>
+
+    <a href="orders.html" class="nav-item">
+        🧾 Orders
+    </a>
+     <a href="admin-repairs.html" class="nav-item">
+        🔨 Repair Requests
+    </a>
+    
+</div>
+
+    <!-- MAIN -->
+    <div class="main">
+        <h3>Add Product</h3>
+
+        <label>Product Image</label>
+<input type="file" id="image" accept="image/*">
+
+
+        <label>Product Name</label>
+        <input id="name" placeholder="Type here">
+
+        <label>Product Description</label>
+        <textarea id="desc" placeholder="Type here"></textarea>
+
+        <div class="row">
+            <select id="category">
+                <option>Laptop</option>
+                <option>Gaming</option>
+                <option>Accessories</option>
+            </select>
+
+            <input id="price" placeholder="Price">
+            <input id="offer" placeholder="Offer Price">
+        </div>
+
+        <button type="button" onclick="addLaptop()">ADD</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

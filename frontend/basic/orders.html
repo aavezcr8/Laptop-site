@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Orders</title>
+
+    <!-- IMPORTANT -->
+    <meta charset="UTF-8">
+
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+    <h2>Prime<span>Computers</span></h2>
+</div>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <p class="nav-item" onclick="location.href='admin.html'">
+            ➕ Add Product
+        </p>
+
+        <p class="nav-item" onclick="location.href='product-list.html'">
+            📦 Product List
+        </p>
+
+        <p class="nav-item active" onclick="location.href='orders.html'">
+            🧾 Orders
+        </p>
+        <p class="nav-item" onclick="location.href='admin-repairs.html'">
+            🔨 Repair Requests
+        </p>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+
+        <h2 class="page-title">📦 Orders Management</h2>
+
+        <table class="orders-table">
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>User</th>
+                    <th>Amount</th>
+                    <th>Transaction ID</th>
+                    <th>Status</th>
+                    <th>Date</th>
+                </tr>
+            </thead>
+
+            <tbody id="adminOrders"></tbody>
+
+        </table>
+
+    </div>
+
+</div>
+<script src="admin-orders.js"></script>
+</body>
+</html>

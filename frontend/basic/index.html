@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Prime Computers | Laptop Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<nav class="navbar">
+    <div class="logo">Prime<span>Computers</span></div>
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#products">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+       <li><a href="my-orders.html">Orders</a></li>
+       <li><a href="my-repairs.html">Repair center</a></li> 
+    </ul>
+    <div class="nav-actions">
+        <button class="seller-btn" onclick="goAdmin()">Seller Dashboard</button>
+      <button class="login-btn" id="authBtn"></button>
+    </div>
+</nav>
+<div class="offer-bar">
+    <div class="offer-track">
+        <span>🔥 SALE 50% OFF on Gaming Laptops</span>
+        <span>🚚 Free Delivery on Orders Above ₹999</span>
+        <span>💳 No Cost EMI Available</span>
+        <span>⚡ Limited Time Offer – Buy Now</span>
+    </div>
+</div>
+<!-- ================= HERO SLIDER ================= -->
+<section class="hero-slider">
+    <div class="hero-slide active">
+        <div class="hero-text">
+            <span class="offer">Exclusive Deal 40% Off</span>
+            <h1>
+                Power Meets Elegance – <br>
+                Best Laptops Just For You
+            </h1>
+            <div class="hero-actions">
+                <button class="order-btn" onclick="scrollToProducts()">Buy Now</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="assets/laptop.png" alt="Laptop">
+        </div>
+    </div>
+    <div class="hero-slide">
+        <div class="hero-text">
+            <span class="offer">Limited Time Offer</span>
+            <h1>
+                Gaming Laptops <br>
+                Built for Performance
+            </h1>
+            <div class="hero-actions">
+                <button class="order-btn" onclick="scrollToProducts()">Buy Now</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="assets/laptop2.png" alt="Gaming Laptop">
+        </div>
+    </div>
+    <div class="hero-slide">
+        <div class="hero-text">
+            <span class="offer">Best Seller</span>
+            <h1>
+                Work • Play • Create <br>
+                All in One Laptop
+            </h1>
+            <div class="hero-actions">
+                <button class="order-btn" onclick="scrollToProducts()">Buy Now</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="assets/laptop3.png" alt="Business Laptop">
+        </div>
+    </div>
+    <div class="dots">
+        <span class="dot active" onclick="showSlide(0)"></span>
+        <span class="dot" onclick="showSlide(1)"></span>
+        <span class="dot" onclick="showSlide(2)"></span>
+    </div>
+</section>
+<h2 id="products" class="featured-title">
+    Featured <span>Products</span>
+</h2>
+<div id="list" class="featured-grid"></div>
+<div class="see-more">
+    <button>See more</button>
+</div>
+<!-- ================= SUBSCRIBE SECTION ================= -->
+<section class="subscribe">
+    <h2>Subscribe now & get <span>20% off</span></h2>
+     <p id="subscribeMsg"></p>
+    <div class="subscribe-box">
+        <input type="email" id="subscribeEmail" placeholder="Enter your email id">
+        <button onclick="subscribeUser()">Subscribe</button>
+    </div>
+    <p id="subscribeMsg"></p>
+</section>
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- LEFT -->
+        <div class="footer-about">
+            <h3>Prime<span>Computers</span></h3>
+            <p>
+                Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.
+            </p>
+        </div>
+        <!-- CENTER -->
+        <div class="footer-links">
+            <h4>Company</h4>
+            <a href="#">Home</a>
+            <a href="#">About us</a>
+            <a href="#">Contact us</a>
+            <a href="#">Privacy policy</a>
+        </div>
+        <!-- RIGHT -->
+        <div class="footer-contact">
+            <h4>Get in touch</h4>
+            <p>8369750353</p>
+            <p>contact@aavez.dev</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        Copyright 2025 © aavez.dev All Right Reserved.
+    </div>
+</footer>
+<script src="script.js"></script>
+<script>
+function scrollToProducts() {
+    document.getElementById("products")
+        .scrollIntoView({ behavior: "smooth" });
+}
+</script>
+</body>
+</html>

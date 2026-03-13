@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Shipping Address</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background: #f3f4f6;
+        }
+
+        .address-page {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            padding: 60px 80px;
+            align-items: center;
+        }
+
+        .address-form {
+            background: #fff;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        .address-form h2 {
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+
+        .address-form h2 span {
+            color: #ff6a00;
+        }
+
+        .address-form input,
+        .address-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+            font-size: 14px;
+        }
+
+        .row-2 {
+            display: flex;
+            gap: 15px;
+        }
+
+        .save-btn {
+            width: 100%;
+            padding: 14px;
+            border-radius: 30px;
+            border: none;
+            background: #ff6a00;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .cancel-btn {
+            width: 100%;
+            padding: 12px;
+            border-radius: 30px;
+            border: none;
+            background: #ccc;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
+        .illustration {
+            text-align: center;
+        }
+
+        .illustration img {
+            width: 80%;
+        }
+
+        @media (max-width: 900px) {
+            .address-page {
+                grid-template-columns: 1fr;
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="address-page">
+
+    <!-- LEFT: FORM -->
+    <div class="address-form">
+
+        <h2>Add Shipping <span>Address</span></h2>
+
+        <input type="text" id="name" placeholder="Full Name">
+        <input type="text" id="phone" placeholder="Phone Number">
+        <input type="text" id="pin" placeholder="Pin Code">
+
+        <textarea id="street" rows="4" placeholder="Address (Area and Street)"></textarea>
+
+        <div class="row-2">
+            <input type="text" id="city" placeholder="City / District">
+            <input type="text" id="state" placeholder="State">
+        </div>
+
+        <button class="save-btn" onclick="saveAddress()">
+            SAVE ADDRESS
+        </button>
+
+        <button class="cancel-btn" onclick="goBack()">
+            Cancel
+        </button>
+
+    </div>
+
+    <!-- RIGHT: ILLUSTRATION -->
+    <div class="illustration">
+        <img src="">
+    </div>
+
+</div>
+
+<script>
+
+function saveAddress() {
+
+    const address = {
+        id: Date.now(),
+        name: document.getElementById("name").value,
+        phone: document.getElementById("phone").value,
+        pin: document.getElementById("pin").value,
+        street: document.getElementById("street").value,
+        city: document.getElementById("city").value,
+        state: document.getElementById("state").value
+    };
+
+    if (!address.name || !address.phone || !address.pin || !address.street) {
+        alert("Please fill all required fields");
+        return;
+    }
+
+    let addresses = JSON.parse(localStorage.getItem("addresses")) || [];
+    addresses.push(address);
+
+    localStorage.setItem("addresses", JSON.stringify(addresses));
+    localStorage.setItem("selectedAddress", JSON.stringify(address));
+
+    alert("Address Saved Successfully ✅");
+
+    window.location.href = "cart.html";
+}
+
+function goBack() {
+    window.location.href = "cart.html";
+}
+
+</script>
+
+</body>
+</html>

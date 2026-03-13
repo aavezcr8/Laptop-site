@@ -1,0 +1,439 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f6f7fb;
+}
+
+/* TOP BAR */
+.topbar {
+    background: white;
+    padding: 15px 30px;
+    border-bottom: 1px solid #ddd;
+}
+
+.topbar span {
+    color: orange;
+}
+
+/* LAYOUT */
+.container {
+    display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    background: #fff3eb;
+    height: 100vh;
+    padding: 20px;
+}
+
+.sidebar p {
+    padding: 12px;
+    cursor: pointer;
+}
+
+.sidebar .active {
+    border-left: 4px solid orange;
+    background: #ffe1cf;
+}
+
+/* MAIN */
+.main {
+    flex: 1;
+    padding: 30px;
+}
+
+.main input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+textarea {
+    height: 90px;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+.row input, .row select {
+    flex: 1;
+}
+
+button {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 12px 26px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+/* LAYOUT */
+.container {
+    display: flex;
+}
+
+/* MAIN */
+.main {
+    flex: 1;
+    padding: 30px;
+    background: #f6f7fb;
+}
+
+.main h2 {
+    margin-bottom: 20px;
+}
+
+/* TABLE */
+.product-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.product-table th {
+    text-align: left;
+    padding: 14px;
+    background: #fafafa;
+    font-weight: 600;
+    border-bottom: 1px solid #eee;
+}
+
+.product-table td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+    vertical-align: middle;
+}
+
+/* PRODUCT CELL */
+.product-cell {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.product-cell img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    background: #f3f3f3;
+    border-radius: 6px;
+    padding: 4px;
+}
+
+/* VISIT BUTTON */
+.visit-btn {
+    background: #ff6a00;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.visit-btn:hover {
+    opacity: 0.9;
+}
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    background: #fff3e9;
+    padding: 20px 0;
+}
+
+/* SIDEBAR ITEMS */
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 20px;
+    color: #333;
+    text-decoration: none;
+    font-size: 15px;
+    cursor: pointer;
+    border-left: 4px solid transparent;
+}
+
+/* HOVER */
+.nav-item:hover {
+    background: #ffe6d3;
+}
+
+/* ACTIVE */
+.nav-item.active {
+    background: #ffe6d3;
+    border-left: 4px solid #ff6a00;
+    font-weight: 600;
+}
+/* ADMIN ORDERS PAGE */
+/* ================= REPAIR REQUEST TABLE FIX ================= */
+
+/* Repair container */
+/* ===== REPAIR REQUEST TABLE FIX ===== */
+
+.table-container {
+    background: #fff;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+/* Table proper layout */
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+/* Header */
+.orders-table thead tr {
+    background: #ff6a00;
+}
+
+.orders-table th {
+    color: white;
+    padding: 14px;
+    text-align: left;
+    font-size: 15px;
+}
+
+/* Body rows */
+.orders-table tbody tr {
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+.orders-table td {
+    padding: 16px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+/* Column widths */
+.orders-table th:nth-child(1),
+.orders-table td:nth-child(1) {
+    width: 15%;
+}
+
+.orders-table th:nth-child(2),
+.orders-table td:nth-child(2) {
+    width: 30%;
+}
+
+.orders-table th:nth-child(3),
+.orders-table td:nth-child(3) {
+    width: 20%;
+}
+
+.orders-table th:nth-child(4),
+.orders-table td:nth-child(4) {
+    width: 15%;
+}
+
+.orders-table th:nth-child(5),
+.orders-table td:nth-child(5) {
+    width: 20%;
+}
+
+/* Status badge */
+.status {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.status.approved {
+    background: #d4edda;
+    color: #155724;
+}
+
+.status.pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.status.rejected {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* Action buttons */
+.approve-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 6px;
+}
+
+.reject-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.approve-btn:hover {
+    background: #218838;
+}
+
+.reject-btn:hover {
+    background: #c82333;
+}
+/* ================= ADMIN REPAIR PAGE ================= */
+
+/* Layout fix */
+.container {
+    display: flex;
+    min-height: calc(100vh - 60px);
+}
+
+/* Sidebar */
+.sidebar {
+    width: 230px;
+    background: #fff3e9;
+    padding-top: 20px;
+    border-right: 1px solid #eee;
+}
+
+/* Sidebar links */
+.nav-item {
+    display: block;
+    padding: 14px 22px;
+    color: #333;
+    text-decoration: none;
+    font-size: 15px;
+    border-left: 4px solid transparent;
+    transition: 0.2s;
+}
+
+.nav-item:hover {
+    background: #ffe6d3;
+}
+
+.nav-item.active {
+    background: #ffe6d3;
+    border-left: 4px solid #ff6a00;
+    font-weight: 600;
+}
+
+/* Main content area */
+.main-content {
+    flex: 1;
+    padding: 30px;
+    background: #f6f7fb;
+}
+
+/* Page title */
+.main-content h2 {
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+/* Table container */
+.table-container {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+/* Table */
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Header */
+.orders-table thead {
+    background: #ff6a00;
+}
+
+.orders-table th {
+    color: white;
+    padding: 14px;
+    font-size: 15px;
+    text-align: left;
+}
+
+/* Body */
+.orders-table td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Hover */
+.orders-table tbody tr:hover {
+    background: #fff4ec;
+}
+
+/* Status */
+.status {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.status.pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.status.approved {
+    background: #d4edda;
+    color: #155724;
+}
+
+.status.rejected {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* Buttons */
+.action-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.approve-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.reject-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.approve-btn:hover {
+    background: #218838;
+}
+
+.reject-btn:hover {
+    background: #c82333;
+}

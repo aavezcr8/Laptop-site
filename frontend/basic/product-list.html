@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product List</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+    <h2>Prime<span>Computers</span></h2>
+</div>
+
+<div class="container">
+
+    <!-- SIDEBAR (SAME AS ADMIN) -->
+    <div class="sidebar">
+        <p class="nav-item" onclick="location.href='admin.html'">
+            ➕ Add Product
+        </p>
+
+        <p class="nav-item active" onclick="location.href='product-list.html'">
+            📦 Product List
+        </p>
+
+        <p class="nav-item" onclick="location.href='orders.html'">
+            🧾 Orders
+        </p>
+        <p class="nav-item" onclick="location.href='admin-repairs.html'">
+        🔨 Repair Requests
+        </p>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+        <h3>All Product</h3>
+
+        <table class="product-table">
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="productTable">
+                <!-- JS se data aayega -->
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

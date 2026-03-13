@@ -1,0 +1,39 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>QuickCart - Payment</title>
+<link rel="stylesheet" href="payment.css">
+</head>
+<body>
+
+<div class="payment-container">
+
+    <h2>Complete Your Payment</h2>
+<div class="order-summary">
+    <h3>Order Summary</h3>
+    <p id="paymentTotal"></p>
+</div>
+<h3>Select Payment Method</h3>
+
+<div class="payment-methods">
+
+    <label>
+        <input type="radio" name="payment" value="CARD">
+        Credit / Debit Card
+    </label>
+
+    <label>
+        <input type="radio" name="payment" value="UPI">
+        UPI Payment
+    </label>
+
+    <label>
+        <input type="radio" name="payment" value="COD">
+        Cash on Delivery
+    </label>
+</div><div id="paymentDetails" class="payment-details"></div>
+<button class="pay-btn" onclick="processPayment()">Pay</button>
+</div>
+<script src="payment.js"></script>
+</body>
+</html>

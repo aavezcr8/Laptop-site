@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 style="margin:30px">🛒 Your Cart</h2>
+
+<div class="cart-wrapper">
+    <div class="cart-table">
+        <div class="cart-header">
+            <div>Product Details</div>
+            <div>Price</div>
+            <div>Quantity</div>
+            <div>Subtotal</div>
+        </div>
+
+        <div id="cartContainer"></div>
+
+        <a href="index.html" class="continue-link">← Continue Shopping</a>
+
+    </div>
+
+    <!-- RIGHT SUMMARY -->
+    <div class="summary-panel">
+
+        <h3>Order Summary</h3>
+
+        <div class="summary-section">
+            <p class="section-title">SELECT ADDRESS</p>
+            <div class="address-dropdown" onclick="toggleAddressList()">
+                <span id="selectedAddressText">No address selected</span>
+                <span>›</span>
+            </div>
+            <div id="addressList" class="address-list"></div>
+        </div><hr>
+        <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="subtotal">₹0</span>
+        </div>
+        <div class="summary-row">
+            <span>GST (18%)</span>
+            <span id="gstAmount">₹0</span>
+        </div>
+
+        <div class="summary-row">
+            <span>Shipping</span>
+            <span id="deliveryCharge">FREE</span>
+        </div>
+
+        <div class="summary-row total-row">
+            <span>Total</span>
+            <span id="totalPrice">₹0</span>
+        </div>
+        <button class="place-order-btn" onclick="goToPayment()">
+            Place Order
+        </button>
+    </div>
+</div>
+<script src="cart.js"></script>
+</body>
+</html>

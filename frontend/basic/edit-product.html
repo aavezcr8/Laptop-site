@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Edit Product | Admin</title>
+<link rel="stylesheet" href="admin.css">
+<style>
+
+.edit-container{
+background:white;
+padding:30px;
+margin:30px;
+border-radius:12px;
+box-shadow:0 2px 12px rgba(0,0,0,0.08);
+width:600px;
+}
+
+.edit-container h2{
+margin-bottom:20px;
+}
+
+.edit-container input,
+.edit-container textarea,
+.edit-container select{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:1px solid #ddd;
+border-radius:8px;
+font-size:14px;
+}
+
+.edit-container textarea{
+height:100px;
+resize:none;
+}
+
+.image-preview{
+width:150px;
+height:150px;
+border-radius:10px;
+object-fit:contain;
+background:#f4f4f4;
+padding:10px;
+margin-bottom:15px;
+border:1px solid #eee;
+}
+
+.update-btn{
+background:#ff6a00;
+color:white;
+border:none;
+padding:14px;
+width:100%;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+.update-btn:hover{
+background:#e85d00;
+}
+
+</style>
+</head>
+<body>
+
+<div class="topbar">
+<h2>Prime<span>Computers</span></h2>
+</div>
+
+<div class="container">
+
+<div class="sidebar">
+
+<a href="admin.html" class="nav-item">
+➕ Add Product
+</a>
+
+<a href="product-list.html" class="nav-item active">
+📦 Product List
+</a>
+
+<a href="orders.html" class="nav-item">
+🧾 Orders
+</a>
+
+<a href="admin-repairs.html" class="nav-item">
+🔧 Repair Requests
+</a>
+
+</div>
+
+<div class="edit-container">
+
+<h2>Edit Product</h2>
+
+<img id="preview" class="image-preview">
+
+<input id="name" placeholder="Product Name">
+
+<input id="price" placeholder="Price">
+
+<input id="offer" placeholder="Offer Price">
+
+<select id="category">
+
+<option value="Laptop">Laptop</option>
+
+<option value="Gaming">Gaming</option>
+
+<option value="Accessories">Accessories</option>
+
+</select>
+
+<textarea id="desc" placeholder="Description"></textarea>
+
+<input type="file" id="image" onchange="previewImage()">
+
+<button onclick="updateProduct()" class="update-btn">
+Update Product
+</button>
+
+</div>
+
+</div>
+
+<script src="edit-product.js"></script>
+
+</body>
+</html>

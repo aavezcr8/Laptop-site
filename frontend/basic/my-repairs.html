@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Prime Computers | Laptop Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<nav class="navbar">
+    <div class="logo">Prime<span>Computers</span></div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#products">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+       <li><a href="my-orders.html">Orders</a></li>
+       <li><a href="my-repairs.html" style="color:#ff6a00;">Repair center</a></li> 
+    </ul>
+    <div class="nav-actions">
+        <button class="seller-btn" onclick="goAdmin()">Seller Dashboard</button>
+       <button class="login-btn" id="authBtn"></button>
+    </div>
+</nav>
+<div class="repair-container">
+
+<h2>🔧 Request Laptop Repair</h2>
+
+<input id="model" placeholder="Laptop Model">
+
+<textarea id="issue" placeholder="Describe issue"></textarea>
+
+<input type="file" id="photo">
+
+<button onclick="submitRepair()" class="checkout-btn">
+Submit Request
+</button>
+
+</div><center><h2>My Repair Requests</h2></center>
+<h2 class="orders-title">My Repair Requests</h2>
+
+<table class="orders-table">
+
+<thead>
+<tr>
+<th>Laptop</th>
+<th>Issue</th>
+<th>Photo</th>
+<th>Status</th>
+<th>Date</th>
+</tr>
+</thead>
+
+<tbody id="repairTable"></tbody>
+
+</table>
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-bottom">
+        Copyright © 2025 PrimeComputers. All Rights Reserved.
+    </div>
+</footer>
+<script src="my-repairs.js"></script>
+<script src="script.js"></script>
+<script src="repair.js"></script>
+</body>
+</html>

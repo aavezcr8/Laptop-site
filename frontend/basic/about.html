@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us - QuickCart</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .about-section {
+            padding: 60px 80px;
+            background: #f5f6f8;
+        }
+
+        .about-container {
+            max-width: 1000px;
+            margin: auto;
+            background: #fff;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        .about-container h1 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .about-container span {
+            color: #ff6a00;
+        }
+
+        .about-container p {
+            line-height: 1.7;
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        .about-features {
+            margin-top: 30px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .feature-box {
+            background: #f3f3f3;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        @media(max-width: 900px){
+            .about-features{
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">Prime<span>Computers</span></div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#products">Shop</a></li>
+        <li><a href="about.html" style="color:#ff6a00;">About</a></li>
+        <li><a href="contact.html" >Contact</a></li>
+        <li><a href="my-orders.html">Orders</a></li>
+         <li><a href="my-repairs.html">Repair center</a></li> 
+    </ul>
+
+    <div class="nav-actions">
+        <button class="seller-btn" onclick="goAdmin()">Seller Dashboard</button>
+       <button class="login-btn" id="authBtn"></button>
+    </div>
+</nav>
+<section class="about-section">
+    <div class="about-container">
+
+        <h1>About <span>QuickCart</span></h1>
+
+        <p>
+            QuickCart is a modern e-commerce platform designed to deliver 
+            a smooth, fast, and secure online shopping experience.
+        </p>
+
+        <p>
+            We provide high-quality laptops, electronics, and accessories 
+            with competitive pricing and reliable delivery services.
+        </p>
+
+        <p>
+            Our goal is to make online shopping simple, transparent, and 
+            accessible for everyone.
+        </p>
+
+        <div class="about-features">
+            <div class="feature-box">
+                🚀 Fast Delivery
+            </div>
+
+            <div class="feature-box">
+                🔒 Secure Payments
+            </div>
+
+            <div class="feature-box">
+                ⭐ Trusted Products
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-bottom">
+        Copyright © 2025 PrimeComputers. All Rights Reserved.
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Orders | PrimeComputers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">Prime<span>Computers</span></div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" >Contact</a></li>
+        <li><a href="my-orders.html" style="color:#ff6a00;">Orders</a></li> 
+        <li><a href="my-repairs.html">Repair center</a></li> 
+    </ul>
+
+    <div class="nav-actions">
+        <button class="seller-btn" onclick="goAdmin()">Seller Dashboard</button>
+        <button class="login-btn" id="authBtn"></button>
+    </div>
+</nav><div class="orders-container">
+
+<h2 class="orders-title">My Orders</h2>
+
+<table class="orders-table">
+
+<thead>
+<tr>
+<th>ID</th>
+<th>Amount</th>
+<th>Transaction</th>
+<th>Status</th>
+<th>Date</th>
+</tr>
+</thead>
+
+<tbody id="ordersBody"></tbody>
+
+</table>
+
+</div>
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-bottom">
+        Copyright © 2025 PrimeComputers. All Rights Reserved.
+    </div>
+</footer>
+<script src="my-orders.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
